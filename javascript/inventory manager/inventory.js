@@ -59,7 +59,14 @@ searchButton.addEventListener("click", () => {
 
   results.forEach(product => {
     const p = document.createElement("p");
-    p.textContent = `${product.name} | ${product.category} | GH₵${product.price.toFixed(2)} | Qty: ${product.quantity} | ${product.status}`;
+    p.textContent = `${product.name} | ${product.category} | GH₵${product.price.toFixed(2)} | Qty: ${product.quantity} | ${product.status} `;
     displayItems.append(p);
   });
 });
+
+//Adding a product
+// const addProductBtn = document.getElementById("addProduct");
+
+// addProductBtn.addEventListener("click", ()=>{
+    
+// })

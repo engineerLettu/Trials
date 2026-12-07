@@ -12,7 +12,42 @@
         <h3>Inventory</h3>
         <h5 class="totalProducts">19 products <span>saved just now</span></h5>
       </div>
-      <button class="addProduct">+ Add product</button>
+      <button class="addProduct" id="addProduct">+ Add product</button>
+
+      <!-- Add product form -->
+      <form id="addProductForm" hidden>
+        <label for="name">Name</label>
+        <input
+          type="text"
+          placeholder="name of product"
+          name="name"
+          id="name"
+        />
+        <label for="price">Price</label>
+        <input
+          type="number"
+          placeholder="price of product"
+          name="price"
+          min="1"
+          id="price"
+        />
+        <label for="quantity">Quantity</label>
+        <input
+          type="number"
+          min="1"
+          placeholder="enter quantity"
+          name="quantity"
+          id="quantity"
+        />
+        <label for="category">Category</label>
+        <select id="category">
+          <option value="stationery">Stationery</option>
+          <option value="kitchen">Kitchen</option>
+          <option value="home">Home</option>
+          <option value="electronics">Electronics</option>
+          <option value="furniture">Furniture</option>
+        </select>
+      </form>
     </header>
     <div class="stats">
       <div class="stat">
@@ -39,7 +74,13 @@
     <main>
       <div class="search-input">
         <div class="search">
-          <input type="search" placeholder="Search products..." name="search" class="search" id="search"/>
+          <input
+            type="search"
+            placeholder="Search products..."
+            name="search"
+            class="search"
+            id="search"
+          />
         </div>
         <select id="category">
           <option value="">Category: All</option>
