@@ -1,0 +1,57 @@
+*{
+  margin: 0;
+  padding: 0;  
+}
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+header{
+    margin: 10px;
+    padding: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between
+}
+
+/* .inventory-header{
+    display: contents;
+    flex-direction: row;
+   justify-content: space-evenly;
+} */
+
+.addProduct{
+    width: 100px;
+    height: 30px;
+    background-color: #053c2f;
+    color: white;
+    border-radius: 8px;
+}
+
+.stats{
+    margin: 10px;
+    padding: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.stat{
+    width: 200px;
+    height: 80px;
+    margin: 5px;
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 7px;
+}
+
+
+/* search-input */
+.search-input{
+    width: 100vw;
+    margin: 5px;
+    padding: 5px;
+    display: flex;
+    flex-direction: row;
+}

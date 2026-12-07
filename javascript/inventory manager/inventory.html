@@ -1,12 +1,65 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="inventory.css" />
     <title>Inventory Manager</title>
-</head>
-<body>
-    <header></header>
-    <main></main>
-</body>
+  </head>
+  <body>
+    <header>
+      <div class="inventory-header">
+        <h3>Inventory</h3>
+        <h5 class="totalProducts">19 products <span>saved just now</span></h5>
+      </div>
+      <button class="addProduct">+ Add product</button>
+    </header>
+    <div class="stats">
+      <div class="stat">
+        <h4>PRODUCTS</h4>
+        <h3>19</h3>
+        <span>across 6 categories</span>
+      </div>
+      <div class="stat">
+        <h4>STOCK VALUE</h4>
+        <h3>GH$13,415</h3>
+        <span>price x quantity</span>
+      </div>
+      <div class="stat">
+        <h4>OUT OF STOCK</h4>
+        <h3>3</h3>
+        <span>needs restocking</span>
+      </div>
+      <div class="stat">
+        <h4>LOW STOCK</h4>
+        <h3>3</h3>
+        <span>5 or fewer left</span>
+      </div>
+    </div>
+    <main>
+      <div class="search-input">
+        <div class="search">
+          <input type="search" placeholder="Search products..." name="search" class="search" id="search"/>
+        </div>
+        <select id="category">
+          <option value="">Category: All</option>
+          <option value="stationery">Stationery</option>
+          <option value="kitchen">Kitchen</option>
+          <option value="home">Home</option>
+          <option value="electronics">Electronics</option>
+          <option value="furniture">Furniture</option>
+        </select>
+        <select id="status">
+          <option value="">Status: All</option>
+          <option value="in stock">In stock</option>
+          <option value="out">Out</option>
+          <option value="low">Low stock</option>
+        </select>
+        <button class="search-button" id="search-button">Search</button>
+        <button>Clear filters</button>
+      </div>
+      <div class="display-items" id="display-items"></div>
+    </main>
+    <script src="inventory.js"></script>
+  </body>
 </html>
