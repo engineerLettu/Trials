@@ -12,7 +12,7 @@ header{
     padding: 5px;
     display: flex;
     flex-direction: row;
-    justify-content:space-between
+    justify-content:space-between;
 }
 
 /* .inventory-header{
@@ -54,4 +54,18 @@ header{
     padding: 5px;
     display: flex;
     flex-direction: row;
+}
+
+/* add form */
+.dialog{
+    justify-self: center;
+    margin: 20px;
+    padding: 10px;
+}
+.addProductForm{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 300px;
+    height: 250px;
 }

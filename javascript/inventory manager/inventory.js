@@ -64,9 +64,28 @@ searchButton.addEventListener("click", () => {
   });
 });
 
-//Adding a product
-// const addProductBtn = document.getElementById("addProduct");
+// Adding a product
+const addProductBtn = document.getElementById("addProduct");
+const form = document.getElementById("addProductForm");
+const dialog = document.getElementById("dialog");
+const closeBtn = document.getElementById("closeButton");
+const submitBtn = document.getElementById("submitProduct");
 
-// addProductBtn.addEventListener("click", ()=>{
-    
-// })
+addProductBtn.addEventListener("click", () =>{
+   form.hidden = !form.hidden;
+    dialog.showModal();
+})
+
+submitBtn.addEventListener("click", () => {
+    const formData = new FormData(form);
+    console.log(formData);
+})
+
+closeBtn.addEventListener("click", (e) => {
+   e.preventDefault();
+
+   form.reset();
+
+   dialog.close();
+})
+

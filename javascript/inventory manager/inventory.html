@@ -15,39 +15,43 @@
       <button class="addProduct" id="addProduct">+ Add product</button>
 
       <!-- Add product form -->
-      <form id="addProductForm" hidden>
-        <label for="name">Name</label>
-        <input
-          type="text"
-          placeholder="name of product"
-          name="name"
-          id="name"
-        />
-        <label for="price">Price</label>
-        <input
-          type="number"
-          placeholder="price of product"
-          name="price"
-          min="1"
-          id="price"
-        />
-        <label for="quantity">Quantity</label>
-        <input
-          type="number"
-          min="1"
-          placeholder="enter quantity"
-          name="quantity"
-          id="quantity"
-        />
-        <label for="category">Category</label>
-        <select id="category">
-          <option value="stationery">Stationery</option>
-          <option value="kitchen">Kitchen</option>
-          <option value="home">Home</option>
-          <option value="electronics">Electronics</option>
-          <option value="furniture">Furniture</option>
-        </select>
-      </form>
+      <dialog class="dialog" id="dialog" aria-autocomplete="none">
+        <form class="addProductForm" id="addProductForm" hidden autocomplete="off">
+          <label for="name">Name</label>
+          <input
+            type="text"
+            placeholder="name of product"
+            name="name"
+            id="name"
+          />
+          <label for="price">Price</label>
+          <input
+            type="number"
+            placeholder="price of product"
+            name="price"
+            min="1"
+            id="price"
+          />
+          <label for="quantity">Quantity</label>
+          <input
+            type="number"
+            min="1"
+            placeholder="enter quantity"
+            name="quantity"
+            id="quantity"
+          />
+          <label for="category">Category</label>
+          <select id="category">
+            <option value="stationery" name="cateogry">Stationery</option>
+            <option value="kitchen" name="category">Kitchen</option>
+            <option value="home" name="category">Home</option>
+            <option value="electronics" name="category">Electronics</option>
+            <option value="furniture" name="category">Furniture</option>
+          </select>
+          <input type="submit" class="submitProduct" id="submitProduct"/>
+          <button class="closeButton" id="closeButton">close</button>
+        </form>
+      </dialog>
     </header>
     <div class="stats">
       <div class="stat">
