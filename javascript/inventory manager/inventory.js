@@ -77,6 +77,7 @@ addProductBtn.addEventListener("click", () =>{
 })
 
 submitBtn.addEventListener("click", () => {
+    Object.entries();
     const formData = new FormData(form);
     console.log(formData);
 })
